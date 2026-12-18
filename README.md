@@ -1,3 +1,9 @@
+<h3 align="center">Check out my Space Shooter Game! 👇</h3>
+
+<p align="center">
+  <img src="https://github.com/yashverma2628/shooter/blob/main/game.gif?raw=true" alt="Space Shooter Game" />
+</p> 
+
 <div align="center">
   
 # 👋 Hello, I'm Shubham Vishwakarma
